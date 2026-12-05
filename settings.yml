@@ -102,7 +102,7 @@ server:
   # If your instance owns a /etc/searxng/settings.yml file, then set the following
   # values there.
 
-  secret_key: "OmFuzTGBvrBz2wfk1V1vKFWQmMtXzE"  # Is overwritten by ${SEARXNG_SECRET}
+  secret_key: "EbICZ1PrUeGBEJGCTuVcym37PFJco"  # Is overwritten by ${SEARXNG_SECRET}
   # Proxy image results through SearXNG. Is overwritten by ${SEARXNG_IMAGE_PROXY}
   image_proxy: false
   # 1.0 and 1.1 are supported
@@ -937,6 +937,13 @@ engines:
     base_url: 'https://www.ebay.com'
     inactive: true
     timeout: 5
+
+  - name: ecosystems
+    engine: ecosystems
+    shortcut: ecosys
+    # contact email must be set to use the engine
+    # contact_email: "foo@example.com"
+    inactive: true
 
   - name: 1x
     engine: www1x

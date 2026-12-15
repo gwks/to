@@ -102,7 +102,7 @@ server:
   # If your instance owns a /etc/searxng/settings.yml file, then set the following
   # values there.
 
-  secret_key: "pa0r1mol1lI3rp7PIEvxpL7oG90FcJ4f"  # Is overwritten by ${SEARXNG_SECRET}
+  secret_key: "gFWcTdv8e73SajXJPlc17KYWZRC35Zsp"  # Is overwritten by ${SEARXNG_SECRET}
   # Proxy image results through SearXNG. Is overwritten by ${SEARXNG_IMAGE_PROXY}
   image_proxy: false
   # 1.0 and 1.1 are supported

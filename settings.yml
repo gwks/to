@@ -102,7 +102,7 @@ server:
   # If your instance owns a /etc/searxng/settings.yml file, then set the following
   # values there.
 
-  secret_key: "N30ZhI8yX4fzp2d2r8tDPpjnbHIdGQz"  # Is overwritten by ${SEARXNG_SECRET}
+  secret_key: "CSmirXVQjf8RgcR2czeoitlEHaUnVnRw"  # Is overwritten by ${SEARXNG_SECRET}
   # Proxy image results through SearXNG. Is overwritten by ${SEARXNG_IMAGE_PROXY}
   image_proxy: false
   # 1.0 and 1.1 are supported
@@ -1952,6 +1952,13 @@ engines:
       use_official_api: true
       require_api_key: false
       results: JSON
+
+  - name: parallelapi
+    engine: parallelapi
+    shortcut: par
+    api_key: ""
+    mode: fast
+    inactive: true
 
   - name: pdbe
     engine: pdbe
